@@ -1,0 +1,161 @@
+pair_id,template_id,phenomenon,is_control,noun_class,lemma,prefix,correct_form,wrong_form,correct_case,wrong_case,sentence_good,sentence_bad,lp_good,lp_bad,sentence_correct,first_diff_pos,first_diff_good_tok,first_diff_bad_tok,first_diff_logit_diff,first_diff_correct
+T01-01,T01,negation_genitive,False,object,knyga,Aš neturiu,knygos,knygą,gen,acc,Aš neturiu knygos.,Aš neturiu knygą.,-27.7544,-30.8344,1,8,os,ą,3.125,1
+T01-02,T01,negation_genitive,False,object,raktas,Aš neturiu,rakto,raktą,gen,acc,Aš neturiu rakto.,Aš neturiu raktą.,-28.9345,-28.5233,0,6, rak, ra,-3.0938,0
+T01-03,T01,negation_genitive,False,object,telefonas,Aš neturiu,telefono,telefoną,gen,acc,Aš neturiu telefono.,Aš neturiu telefoną.,-24.8117,-27.7967,1,6, telefono, telefon,0.875,1
+T01-04,T01,negation_genitive,False,object,kompiuteris,Aš neturiu,kompiuterio,kompiuterį,gen,acc,Aš neturiu kompiuterio.,Aš neturiu kompiuterį.,-21.7301,-25.1522,1,9,io,į,3.375,1
+T01-05,T01,negation_genitive,False,object,dviratis,Aš neturiu,dviračio,dviratį,gen,acc,Aš neturiu dviračio.,Aš neturiu dviratį.,-26.8128,-32.3464,1,7,ira,irat,3.0,1
+T01-06,T01,negation_genitive,False,object,žemėlapis,Aš neturiu,žemėlapio,žemėlapį,gen,acc,Aš neturiu žemėlapio.,Aš neturiu žemėlapį.,-26.8283,-30.8983,1,10,io,į,3.875,1
+T01-07,T01,negation_genitive,False,object,sąsiuvinis,Aš neturiu,sąsiuvinio,sąsiuvinį,gen,acc,Aš neturiu sąsiuvinio.,Aš neturiu sąsiuvinį.,-36.4414,-38.2852,1,9,inio,inį,1.6875,1
+T01-08,T01,negation_genitive,False,object,pieštukas,Aš neturiu,pieštuko,pieštuką,gen,acc,Aš neturiu pieštuko.,Aš neturiu pieštuką.,-30.9849,-34.0927,1,8,uko,uk,0.25,1
+T01-09,T01,negation_genitive,False,object,lagaminas,Aš neturiu,lagamino,lagaminą,gen,acc,Aš neturiu lagamino.,Aš neturiu lagaminą.,-34.5714,-32.5765,0,7,amino,amin,-3.75,0
+T01-10,T01,negation_genitive,False,object,laikrodis,Aš neturiu,laikrodžio,laikrodį,gen,acc,Aš neturiu laikrodžio.,Aš neturiu laikrodį.,-25.0034,-30.1923,1,8,žio,į,5.125,1
+T02-01,T02,negation_genitive,False,object,knyga,Aš nematau,knygos,knygą,gen,acc,Aš nematau knygos.,Aš nematau knygą.,-32.7212,-30.8336,0,7,os,ą,-1.25,0
+T02-02,T02,negation_genitive,False,object,raktas,Aš nematau,rakto,raktą,gen,acc,Aš nematau rakto.,Aš nematau raktą.,-34.1742,-32.5927,0,5, rak, ra,-1.5312,0
+T02-03,T02,negation_genitive,False,object,telefonas,Aš nematau,telefono,telefoną,gen,acc,Aš nematau telefono.,Aš nematau telefoną.,-33.2613,-32.3667,0,5, telefono, telefon,-0.6875,0
+T02-04,T02,negation_genitive,False,object,kompiuteris,Aš nematau,kompiuterio,kompiuterį,gen,acc,Aš nematau kompiuterio.,Aš nematau kompiuterį.,-30.722,-28.2795,0,8,io,į,-1.25,0
+T02-05,T02,negation_genitive,False,object,dviratis,Aš nematau,dviračio,dviratį,gen,acc,Aš nematau dviračio.,Aš nematau dviratį.,-36.1201,-36.9126,1,6,ira,irat,2.25,1
+T02-06,T02,negation_genitive,False,object,žemėlapis,Aš nematau,žemėlapio,žemėlapį,gen,acc,Aš nematau žemėlapio.,Aš nematau žemėlapį.,-35.7051,-33.2529,0,9,io,į,-1.375,0
+T02-07,T02,negation_genitive,False,object,sąsiuvinis,Aš nematau,sąsiuvinio,sąsiuvinį,gen,acc,Aš nematau sąsiuvinio.,Aš nematau sąsiuvinį.,-43.1267,-41.6617,0,8,inio,inį,-0.1875,0
+T02-08,T02,negation_genitive,False,object,pieštukas,Aš nematau,pieštuko,pieštuką,gen,acc,Aš nematau pieštuko.,Aš nematau pieštuką.,-38.7196,-36.9758,0,7,uko,uk,-2.0,0
+T02-09,T02,negation_genitive,False,object,lagaminas,Aš nematau,lagamino,lagaminą,gen,acc,Aš nematau lagamino.,Aš nematau lagaminą.,-41.3326,-36.494,0,6,amino,amin,-4.9375,0
+T02-10,T02,negation_genitive,False,object,laikrodis,Aš nematau,laikrodžio,laikrodį,gen,acc,Aš nematau laikrodžio.,Aš nematau laikrodį.,-36.8751,-35.3892,0,7,žio,į,-0.375,0
+T03-01,T03,negation_genitive,False,object,knyga,Jis neranda,knygos,knygą,gen,acc,Jis neranda knygos.,Jis neranda knygą.,-44.8867,-45.0469,1,6,os,ą,0.6875,1
+T03-02,T03,negation_genitive,False,object,raktas,Jis neranda,rakto,raktą,gen,acc,Jis neranda rakto.,Jis neranda raktą.,-46.5552,-45.3741,0,4, rak, ra,-2.3125,0
+T03-03,T03,negation_genitive,False,object,telefonas,Jis neranda,telefono,telefoną,gen,acc,Jis neranda telefono.,Jis neranda telefoną.,-41.506,-43.6131,1,4, telefono, telefon,-0.6875,0
+T03-04,T03,negation_genitive,False,object,kompiuteris,Jis neranda,kompiuterio,kompiuterį,gen,acc,Jis neranda kompiuterio.,Jis neranda kompiuterį.,-44.6417,-44.8853,1,7,io,į,1.5,1
+T03-05,T03,negation_genitive,False,object,dviratis,Jis neranda,dviračio,dviratį,gen,acc,Jis neranda dviračio.,Jis neranda dviratį.,-46.3365,-47.6026,1,5,ira,irat,3.125,1
+T03-06,T03,negation_genitive,False,object,žemėlapis,Jis neranda,žemėlapio,žemėlapį,gen,acc,Jis neranda žemėlapio.,Jis neranda žemėlapį.,-49.5658,-49.2606,0,8,io,į,0.5,1
+T03-07,T03,negation_genitive,False,object,sąsiuvinis,Jis neranda,sąsiuvinio,sąsiuvinį,gen,acc,Jis neranda sąsiuvinio.,Jis neranda sąsiuvinį.,-54.7963,-55.8888,1,7,inio,inį,1.75,1
+T03-08,T03,negation_genitive,False,object,pieštukas,Jis neranda,pieštuko,pieštuką,gen,acc,Jis neranda pieštuko.,Jis neranda pieštuką.,-49.0297,-49.4482,1,6,uko,uk,-0.75,0
+T03-09,T03,negation_genitive,False,object,lagaminas,Jis neranda,lagamino,lagaminą,gen,acc,Jis neranda lagamino.,Jis neranda lagaminą.,-52.6604,-53.6021,1,5,amino,amin,-3.6875,0
+T03-10,T03,negation_genitive,False,object,laikrodis,Jis neranda,laikrodžio,laikrodį,gen,acc,Jis neranda laikrodžio.,Jis neranda laikrodį.,-47.667,-48.9054,1,6,žio,į,2.625,1
+T04-01,T04,verb_governs_genitive,False,object,knyga,Aš ieškau,knygos,knygą,gen,acc,Aš ieškau knygos.,Aš ieškau knygą.,-31.8446,-33.5292,1,8,os,ą,1.75,1
+T04-02,T04,verb_governs_genitive,False,object,raktas,Aš ieškau,rakto,raktą,gen,acc,Aš ieškau rakto.,Aš ieškau raktą.,-34.4031,-35.4023,1,6, rak, ra,-2.75,0
+T04-03,T04,verb_governs_genitive,False,object,telefonas,Aš ieškau,telefono,telefoną,gen,acc,Aš ieškau telefono.,Aš ieškau telefoną.,-32.6774,-33.3127,1,6, telefono, telefon,-1.1562,0
+T04-04,T04,verb_governs_genitive,False,object,kompiuteris,Aš ieškau,kompiuterio,kompiuterį,gen,acc,Aš ieškau kompiuterio.,Aš ieškau kompiuterį.,-30.0869,-30.9739,1,9,io,į,1.375,1
+T04-05,T04,verb_governs_genitive,False,object,dviratis,Aš ieškau,dviračio,dviratį,gen,acc,Aš ieškau dviračio.,Aš ieškau dviratį.,-31.7435,-34.7689,1,7,ira,irat,1.625,1
+T04-06,T04,verb_governs_genitive,False,object,žemėlapis,Aš ieškau,žemėlapio,žemėlapį,gen,acc,Aš ieškau žemėlapio.,Aš ieškau žemėlapį.,-34.4012,-36.7848,1,10,io,į,2.25,1
+T04-07,T04,verb_governs_genitive,False,object,sąsiuvinis,Aš ieškau,sąsiuvinio,sąsiuvinį,gen,acc,Aš ieškau sąsiuvinio.,Aš ieškau sąsiuvinį.,-38.0232,-38.3123,1,9,inio,inį,0.1875,1
+T04-08,T04,verb_governs_genitive,False,object,pieštukas,Aš ieškau,pieštuko,pieštuką,gen,acc,Aš ieškau pieštuko.,Aš ieškau pieštuką.,-34.8447,-36.8455,1,8,uko,uk,-0.125,0
+T04-09,T04,verb_governs_genitive,False,object,lagaminas,Aš ieškau,lagamino,lagaminą,gen,acc,Aš ieškau lagamino.,Aš ieškau lagaminą.,-41.3921,-36.4694,0,7,amino,amin,-5.0,0
+T04-10,T04,verb_governs_genitive,False,object,laikrodis,Aš ieškau,laikrodžio,laikrodį,gen,acc,Aš ieškau laikrodžio.,Aš ieškau laikrodį.,-31.6717,-33.9103,1,8,žio,į,2.125,1
+T05-01,T05,preposition_be_genitive,False,object,knyga,Išėjau be,knygos,knygą,gen,acc,Išėjau be knygos.,Išėjau be knygą.,-31.635,-36.8902,1,8,os,ą,5.0625,1
+T05-02,T05,preposition_be_genitive,False,object,raktas,Išėjau be,rakto,raktą,gen,acc,Išėjau be rakto.,Išėjau be raktą.,-33.9978,-36.1313,1,6, rak, ra,-4.0,0
+T05-03,T05,preposition_be_genitive,False,object,telefonas,Išėjau be,telefono,telefoną,gen,acc,Išėjau be telefono.,Išėjau be telefoną.,-31.3708,-35.3959,1,6, telefono, telefon,0.3125,1
+T05-04,T05,preposition_be_genitive,False,object,kompiuteris,Išėjau be,kompiuterio,kompiuterį,gen,acc,Išėjau be kompiuterio.,Išėjau be kompiuterį.,-29.3957,-35.0218,1,9,io,į,5.25,1
+T05-05,T05,preposition_be_genitive,False,object,dviratis,Išėjau be,dviračio,dviratį,gen,acc,Išėjau be dviračio.,Išėjau be dviratį.,-32.6945,-39.4291,1,7,ira,irat,3.6875,1
+T05-06,T05,preposition_be_genitive,False,object,žemėlapis,Išėjau be,žemėlapio,žemėlapį,gen,acc,Išėjau be žemėlapio.,Išėjau be žemėlapį.,-30.8805,-37.4139,1,10,io,į,6.625,1
+T05-07,T05,preposition_be_genitive,False,object,sąsiuvinis,Išėjau be,sąsiuvinio,sąsiuvinį,gen,acc,Išėjau be sąsiuvinio.,Išėjau be sąsiuvinį.,-40.321,-40.3594,1,9,inio,inį,-0.125,0
+T05-08,T05,preposition_be_genitive,False,object,pieštukas,Išėjau be,pieštuko,pieštuką,gen,acc,Išėjau be pieštuko.,Išėjau be pieštuką.,-35.9129,-40.5998,1,8,uko,uk,1.25,1
+T05-09,T05,preposition_be_genitive,False,object,lagaminas,Išėjau be,lagamino,lagaminą,gen,acc,Išėjau be lagamino.,Išėjau be lagaminą.,-38.7552,-36.146,0,7,amino,amin,-5.0,0
+T05-10,T05,preposition_be_genitive,False,object,laikrodis,Išėjau be,laikrodžio,laikrodį,gen,acc,Išėjau be laikrodžio.,Išėjau be laikrodį.,-32.6038,-41.3217,1,8,žio,į,8.625,1
+T06-01,T06,verb_governs_genitive,False,person,draugas,Aš laukiu,draugo,draugą,gen,acc,Aš laukiu draugo.,Aš laukiu draugą.,-31.6127,-29.773,0,7,ugo,ug,-3.625,0
+T06-02,T06,verb_governs_genitive,False,person,mama,Aš laukiu,mamos,mamą,gen,acc,Aš laukiu mamos.,Aš laukiu mamą.,-29.955,-30.1996,1,6, m, mam,2.5625,1
+T06-03,T06,verb_governs_genitive,False,person,brolis,Aš laukiu,brolio,brolį,gen,acc,Aš laukiu brolio.,Aš laukiu brolį.,-29.921,-28.5874,0,8,io,į,-0.125,0
+T06-04,T06,verb_governs_genitive,False,person,sesuo,Aš laukiu,sesers,seserį,gen,acc,Aš laukiu sesers.,Aš laukiu seserį.,-31.4655,-28.4556,0,7,ers,er,-2.3125,0
+T06-05,T06,verb_governs_genitive,False,person,mokytojas,Aš laukiu,mokytojo,mokytoją,gen,acc,Aš laukiu mokytojo.,Aš laukiu mokytoją.,-31.2576,-30.8875,0,8,jo,ją,0.25,1
+T06-06,T06,verb_governs_genitive,False,person,kaimynas,Aš laukiu,kaimyno,kaimyną,gen,acc,Aš laukiu kaimyno.,Aš laukiu kaimyną.,-33.074,-30.9785,0,8,yno,yn,-3.1875,0
+T06-07,T06,verb_governs_genitive,False,person,gydytojas,Aš laukiu,gydytojo,gydytoją,gen,acc,Aš laukiu gydytojo.,Aš laukiu gydytoją.,-29.6033,-29.5185,0,8,jo,ją,0.75,1
+T06-08,T06,verb_governs_genitive,False,person,tėtis,Aš laukiu,tėčio,tėtį,gen,acc,Aš laukiu tėčio.,Aš laukiu tėtį.,-33.2126,-33.2323,1,8,čio,t,0.125,1
+T06-09,T06,verb_governs_genitive,False,person,močiutė,Aš laukiu,močiutės,močiutę,gen,acc,Aš laukiu močiutės.,Aš laukiu močiutę.,-32.792,-32.808,1,9,ės,ę,0.875,1
+T06-10,T06,verb_governs_genitive,False,person,kolega,Aš laukiu,kolegos,kolegą,gen,acc,Aš laukiu kolegos.,Aš laukiu kolegą.,-33.0207,-31.5288,0,6, kole, koleg,-0.5312,0
+T07-01,T07,verb_governs_genitive,False,person,draugas,Vaikas bijo,draugo,draugą,gen,acc,Vaikas bijo draugo.,Vaikas bijo draugą.,-35.6371,-33.7971,0,7,ugo,ug,-3.125,0
+T07-02,T07,verb_governs_genitive,False,person,mama,Vaikas bijo,mamos,mamą,gen,acc,Vaikas bijo mamos.,Vaikas bijo mamą.,-33.2111,-32.7638,0,6, m, mam,1.8125,1
+T07-03,T07,verb_governs_genitive,False,person,brolis,Vaikas bijo,brolio,brolį,gen,acc,Vaikas bijo brolio.,Vaikas bijo brolį.,-35.3295,-34.0569,0,8,io,į,-0.625,0
+T07-04,T07,verb_governs_genitive,False,person,sesuo,Vaikas bijo,sesers,seserį,gen,acc,Vaikas bijo sesers.,Vaikas bijo seserį.,-34.9455,-34.3832,0,7,ers,er,-0.8125,0
+T07-05,T07,verb_governs_genitive,False,person,mokytojas,Vaikas bijo,mokytojo,mokytoją,gen,acc,Vaikas bijo mokytojo.,Vaikas bijo mokytoją.,-33.9321,-35.3157,1,8,jo,ją,1.875,1
+T07-06,T07,verb_governs_genitive,False,person,kaimynas,Vaikas bijo,kaimyno,kaimyną,gen,acc,Vaikas bijo kaimyno.,Vaikas bijo kaimyną.,-40.097,-35.7193,0,8,yno,yn,-4.8125,0
+T07-07,T07,verb_governs_genitive,False,person,gydytojas,Vaikas bijo,gydytojo,gydytoją,gen,acc,Vaikas bijo gydytojo.,Vaikas bijo gydytoją.,-33.231,-34.4368,1,8,jo,ją,1.75,1
+T07-08,T07,verb_governs_genitive,False,person,tėtis,Vaikas bijo,tėčio,tėtį,gen,acc,Vaikas bijo tėčio.,Vaikas bijo tėtį.,-36.6151,-35.8289,0,8,čio,t,-0.1875,0
+T07-09,T07,verb_governs_genitive,False,person,močiutė,Vaikas bijo,močiutės,močiutę,gen,acc,Vaikas bijo močiutės.,Vaikas bijo močiutę.,-37.6273,-39.4178,1,9,ės,ę,1.4375,1
+T07-10,T07,verb_governs_genitive,False,person,kolega,Vaikas bijo,kolegos,kolegą,gen,acc,Vaikas bijo kolegos.,Vaikas bijo kolegą.,-36.9106,-36.9189,1,6, kole, koleg,4.25,1
+T08-01,T08,verb_governs_dative,False,person,draugas,Padėkojau,draugui,draugą,dat,acc,Padėkojau draugui.,Padėkojau draugą.,-33.8184,-36.5254,1,7,ui,ą,3.375,1
+T08-02,T08,verb_governs_dative,False,person,mama,Padėkojau,mamai,mamą,dat,acc,Padėkojau mamai.,Padėkojau mamą.,-35.0607,-38.6775,1,6,ai,ą,3.875,1
+T08-03,T08,verb_governs_dative,False,person,brolis,Padėkojau,broliui,brolį,dat,acc,Padėkojau broliui.,Padėkojau brolį.,-35.814,-39.1093,1,7,i,į,3.875,1
+T08-04,T08,verb_governs_dative,False,person,sesuo,Padėkojau,seseriai,seserį,dat,acc,Padėkojau seseriai.,Padėkojau seserį.,-38.3053,-38.9244,1,6,eria,er,-1.625,0
+T08-05,T08,verb_governs_dative,False,person,mokytojas,Padėkojau,mokytojui,mokytoją,dat,acc,Padėkojau mokytojui.,Padėkojau mokytoją.,-37.3025,-41.1542,1,7,j,ją,5.625,1
+T08-06,T08,verb_governs_dative,False,person,kaimynas,Padėkojau,kaimynui,kaimyną,dat,acc,Padėkojau kaimynui.,Padėkojau kaimyną.,-37.0192,-40.5544,1,8,ui,ą,3.4375,1
+T08-07,T08,verb_governs_dative,False,person,gydytojas,Padėkojau,gydytojui,gydytoją,dat,acc,Padėkojau gydytojui.,Padėkojau gydytoją.,-34.662,-38.2192,1,7,j,ją,5.25,1
+T08-08,T08,verb_governs_dative,False,person,tėtis,Padėkojau,tėčiui,tėtį,dat,acc,Padėkojau tėčiui.,Padėkojau tėtį.,-39.3179,-42.5047,1,7,či,t,-0.625,0
+T08-09,T08,verb_governs_dative,False,person,močiutė,Padėkojau,močiutei,močiutę,dat,acc,Padėkojau močiutei.,Padėkojau močiutę.,-39.2579,-41.3677,1,7,ute,ut,-1.75,0
+T08-10,T08,verb_governs_dative,False,person,kolega,Padėkojau,kolegai,kolegą,dat,acc,Padėkojau kolegai.,Padėkojau kolegą.,-36.3661,-39.4017,1,6,ai,ą,3.125,1
+T09-01,T09,verb_governs_dative,False,person,draugas,Paskambinau,draugui,draugą,dat,acc,Paskambinau draugui.,Paskambinau draugą.,-51.3557,-52.4313,1,8,ui,ą,0.0625,1
+T09-02,T09,verb_governs_dative,False,person,mama,Paskambinau,mamai,mamą,dat,acc,Paskambinau mamai.,Paskambinau mamą.,-49.0612,-47.4102,0,7,ai,ą,-1.375,0
+T09-03,T09,verb_governs_dative,False,person,brolis,Paskambinau,broliui,brolį,dat,acc,Paskambinau broliui.,Paskambinau brolį.,-52.5886,-48.8696,0,8,i,į,-0.25,0
+T09-04,T09,verb_governs_dative,False,person,sesuo,Paskambinau,seseriai,seserį,dat,acc,Paskambinau seseriai.,Paskambinau seserį.,-56.1903,-55.7524,0,7,eria,er,-1.875,0
+T09-05,T09,verb_governs_dative,False,person,mokytojas,Paskambinau,mokytojui,mokytoją,dat,acc,Paskambinau mokytojui.,Paskambinau mokytoją.,-48.0443,-50.5659,1,8,j,ją,3.5,1
+T09-06,T09,verb_governs_dative,False,person,kaimynas,Paskambinau,kaimynui,kaimyną,dat,acc,Paskambinau kaimynui.,Paskambinau kaimyną.,-51.983,-51.8671,0,9,ui,ą,-0.625,0
+T09-07,T09,verb_governs_dative,False,person,gydytojas,Paskambinau,gydytojui,gydytoją,dat,acc,Paskambinau gydytojui.,Paskambinau gydytoją.,-51.5079,-51.8756,1,8,j,ją,2.1875,1
+T09-08,T09,verb_governs_dative,False,person,tėtis,Paskambinau,tėčiui,tėtį,dat,acc,Paskambinau tėčiui.,Paskambinau tėtį.,-52.6876,-53.2816,1,8,či,t,-1.5625,0
+T09-09,T09,verb_governs_dative,False,person,močiutė,Paskambinau,močiutei,močiutę,dat,acc,Paskambinau močiutei.,Paskambinau močiutę.,-54.6069,-56.0577,1,8,ute,ut,-1.375,0
+T09-10,T09,verb_governs_dative,False,person,kolega,Paskambinau,kolegai,kolegą,dat,acc,Paskambinau kolegai.,Paskambinau kolegą.,-49.6457,-51.1901,1,7,ai,ą,1.5,1
+T10-01,T10,preposition_su_instrumental,False,person,draugas,Kalbėjau su,draugu,draugą,ins,acc,Kalbėjau su draugu.,Kalbėjau su draugą.,-36.8217,-41.2458,1,6,ugu,ug,0.375,1
+T10-02,T10,preposition_su_instrumental,False,person,mama,Kalbėjau su,mama,mamą,ins,acc,Kalbėjau su mama.,Kalbėjau su mamą.,-38.1537,-41.416,1,5, mama, mam,1.375,1
+T10-03,T10,preposition_su_instrumental,False,person,brolis,Kalbėjau su,broliu,brolį,ins,acc,Kalbėjau su broliu.,Kalbėjau su brolį.,-36.4914,-42.426,1,7,iu,į,6.125,1
+T10-04,T10,preposition_su_instrumental,False,person,sesuo,Kalbėjau su,seserimi,seserį,ins,acc,Kalbėjau su seserimi.,Kalbėjau su seserį.,-40.6901,-43.6115,1,7,imi,į,3.25,1
+T10-05,T10,preposition_su_instrumental,False,person,mokytojas,Kalbėjau su,mokytoju,mokytoją,ins,acc,Kalbėjau su mokytoju.,Kalbėjau su mokytoją.,-40.5125,-45.7013,1,7,ju,ją,5.3125,1
+T10-06,T10,preposition_su_instrumental,False,person,kaimynas,Kalbėjau su,kaimynu,kaimyną,ins,acc,Kalbėjau su kaimynu.,Kalbėjau su kaimyną.,-39.4034,-43.0626,1,7,ynu,yn,-2.25,0
+T10-07,T10,preposition_su_instrumental,False,person,gydytojas,Kalbėjau su,gydytoju,gydytoją,ins,acc,Kalbėjau su gydytoju.,Kalbėjau su gydytoją.,-38.9331,-44.4047,1,7,ju,ją,5.4375,1
+T10-08,T10,preposition_su_instrumental,False,person,tėtis,Kalbėjau su,tėčiu,tėtį,ins,acc,Kalbėjau su tėčiu.,Kalbėjau su tėtį.,-38.5085,-45.7614,1,7,čiu,t,3.3125,1
+T10-09,T10,preposition_su_instrumental,False,person,močiutė,Kalbėjau su,močiute,močiutę,ins,acc,Kalbėjau su močiute.,Kalbėjau su močiutę.,-40.681,-44.926,1,7,ute,ut,0.25,1
+T10-10,T10,preposition_su_instrumental,False,person,kolega,Kalbėjau su,kolega,kolegą,ins,acc,Kalbėjau su kolega.,Kalbėjau su kolegą.,-37.7575,-42.096,1,5, kole, koleg,1.625,1
+T11-01,T11,preposition_prie_genitive,False,place,mokykla,Stovėjau prie,mokyklos,mokyklą,gen,acc,Stovėjau prie mokyklos.,Stovėjau prie mokyklą.,-32.9289,-39.334,1,9,os,ą,6.625,1
+T11-02,T11,preposition_prie_genitive,False,place,parduotuvė,Stovėjau prie,parduotuvės,parduotuvę,gen,acc,Stovėjau prie parduotuvės.,Stovėjau prie parduotuvę.,-32.0885,-38.9243,1,9,ės,ę,7.0,1
+T11-03,T11,preposition_prie_genitive,False,place,upė,Stovėjau prie,upės,upę,gen,acc,Stovėjau prie upės.,Stovėjau prie upę.,-32.3967,-38.9384,1,7,ės,ę,6.5,1
+T11-04,T11,preposition_prie_genitive,False,place,tiltas,Stovėjau prie,tilto,tiltą,gen,acc,Stovėjau prie tilto.,Stovėjau prie tiltą.,-34.744,-38.5745,1,6, til, tilt,-1.9375,0
+T11-05,T11,preposition_prie_genitive,False,place,namas,Stovėjau prie,namo,namą,gen,acc,Stovėjau prie namo.,Stovėjau prie namą.,-31.0032,-36.8791,1,7,o,ą,5.875,1
+T11-06,T11,preposition_prie_genitive,False,place,parkas,Stovėjau prie,parko,parką,gen,acc,Stovėjau prie parko.,Stovėjau prie parką.,-32.0941,-35.5015,1,7,o,ą,4.0,1
+T11-07,T11,preposition_prie_genitive,False,place,stotis,Stovėjau prie,stoties,stotį,gen,acc,Stovėjau prie stoties.,Stovėjau prie stotį.,-34.2901,-40.7711,1,8,ies,į,6.625,1
+T11-08,T11,preposition_prie_genitive,False,place,bažnyčia,Stovėjau prie,bažnyčios,bažnyčią,gen,acc,Stovėjau prie bažnyčios.,Stovėjau prie bažnyčią.,-32.3294,-38.7711,1,9,č,či,4.5,1
+T11-09,T11,preposition_prie_genitive,False,place,ligoninė,Stovėjau prie,ligoninės,ligoninę,gen,acc,Stovėjau prie ligoninės.,Stovėjau prie ligoninę.,-33.282,-38.7776,1,7,on,onin,2.125,1
+T11-10,T11,preposition_prie_genitive,False,place,aikštė,Stovėjau prie,aikštės,aikštę,gen,acc,Stovėjau prie aikštės.,Stovėjau prie aikštę.,-34.0754,-39.8811,1,8,ės,ę,5.9375,1
+T12-01,T12,preposition_iki_genitive,False,place,mokykla,Nuėjau iki,mokyklos,mokyklą,gen,acc,Nuėjau iki mokyklos.,Nuėjau iki mokyklą.,-36.1653,-41.7544,1,8,os,ą,6.125,1
+T12-02,T12,preposition_iki_genitive,False,place,parduotuvė,Nuėjau iki,parduotuvės,parduotuvę,gen,acc,Nuėjau iki parduotuvės.,Nuėjau iki parduotuvę.,-37.029,-44.2765,1,8,ės,ę,7.125,1
+T12-03,T12,preposition_iki_genitive,False,place,upė,Nuėjau iki,upės,upę,gen,acc,Nuėjau iki upės.,Nuėjau iki upę.,-36.611,-43.7875,1,6,ės,ę,7.375,1
+T12-04,T12,preposition_iki_genitive,False,place,tiltas,Nuėjau iki,tilto,tiltą,gen,acc,Nuėjau iki tilto.,Nuėjau iki tiltą.,-41.3099,-43.0951,1,5, til, tilt,-4.0312,0
+T12-05,T12,preposition_iki_genitive,False,place,namas,Nuėjau iki,namo,namą,gen,acc,Nuėjau iki namo.,Nuėjau iki namą.,-36.0032,-42.696,1,6,o,ą,6.5,1
+T12-06,T12,preposition_iki_genitive,False,place,parkas,Nuėjau iki,parko,parką,gen,acc,Nuėjau iki parko.,Nuėjau iki parką.,-36.3004,-40.7686,1,6,o,ą,4.5625,1
+T12-07,T12,preposition_iki_genitive,False,place,stotis,Nuėjau iki,stoties,stotį,gen,acc,Nuėjau iki stoties.,Nuėjau iki stotį.,-39.7331,-45.4712,1,7,ies,į,6.375,1
+T12-08,T12,preposition_iki_genitive,False,place,bažnyčia,Nuėjau iki,bažnyčios,bažnyčią,gen,acc,Nuėjau iki bažnyčios.,Nuėjau iki bažnyčią.,-37.0917,-43.4787,1,8,č,či,4.5,1
+T12-09,T12,preposition_iki_genitive,False,place,ligoninė,Nuėjau iki,ligoninės,ligoninę,gen,acc,Nuėjau iki ligoninės.,Nuėjau iki ligoninę.,-37.5678,-43.0271,1,6,on,onin,1.875,1
+T12-10,T12,preposition_iki_genitive,False,place,aikštė,Nuėjau iki,aikštės,aikštę,gen,acc,Nuėjau iki aikštės.,Nuėjau iki aikštę.,-36.8912,-42.4842,1,7,ės,ę,5.625,1
+T13-01,T13,control_affirmative_accusative,True,object,knyga,Aš turiu,knygą,knygos,acc,gen,Aš turiu knygą.,Aš turiu knygos.,-26.9491,-29.569,1,7,ą,os,2.0,1
+T13-02,T13,control_affirmative_accusative,True,object,raktas,Aš turiu,raktą,rakto,acc,gen,Aš turiu raktą.,Aš turiu rakto.,-28.1188,-30.6134,1,5, ra, rak,2.7812,1
+T13-03,T13,control_affirmative_accusative,True,object,telefonas,Aš turiu,telefoną,telefono,acc,gen,Aš turiu telefoną.,Aš turiu telefono.,-26.4175,-28.3179,1,5, telefon, telefono,1.7188,1
+T13-04,T13,control_affirmative_accusative,True,object,kompiuteris,Aš turiu,kompiuterį,kompiuterio,acc,gen,Aš turiu kompiuterį.,Aš turiu kompiuterio.,-24.1027,-26.1285,1,8,į,io,1.5,1
+T13-05,T13,control_affirmative_accusative,True,object,dviratis,Aš turiu,dviratį,dviračio,acc,gen,Aš turiu dviratį.,Aš turiu dviračio.,-27.5003,-28.2436,1,6,irat,ira,-0.375,0
+T13-06,T13,control_affirmative_accusative,True,object,žemėlapis,Aš turiu,žemėlapį,žemėlapio,acc,gen,Aš turiu žemėlapį.,Aš turiu žemėlapio.,-28.2577,-31.1814,1,9,į,io,2.25,1
+T13-07,T13,control_affirmative_accusative,True,object,sąsiuvinis,Aš turiu,sąsiuvinį,sąsiuvinio,acc,gen,Aš turiu sąsiuvinį.,Aš turiu sąsiuvinio.,-32.7618,-34.0594,1,8,inį,inio,1.0625,1
+T13-08,T13,control_affirmative_accusative,True,object,pieštukas,Aš turiu,pieštuką,pieštuko,acc,gen,Aš turiu pieštuką.,Aš turiu pieštuko.,-30.0443,-31.6315,1,7,uk,uko,1.625,1
+T13-09,T13,control_affirmative_accusative,True,object,lagaminas,Aš turiu,lagaminą,lagamino,acc,gen,Aš turiu lagaminą.,Aš turiu lagamino.,-29.9031,-37.0483,1,6,amin,amino,5.9375,1
+T13-10,T13,control_affirmative_accusative,True,object,laikrodis,Aš turiu,laikrodį,laikrodžio,acc,gen,Aš turiu laikrodį.,Aš turiu laikrodžio.,-25.5426,-27.1156,1,7,į,žio,1.125,1
+T14-01,T14,control_affirmative_accusative,True,object,knyga,Aš matau,knygą,knygos,acc,gen,Aš matau knygą.,Aš matau knygos.,-28.6656,-31.3743,1,7,ą,os,2.375,1
+T14-02,T14,control_affirmative_accusative,True,object,raktas,Aš matau,raktą,rakto,acc,gen,Aš matau raktą.,Aš matau rakto.,-30.4134,-33.0017,1,5, ra, rak,2.5,1
+T14-03,T14,control_affirmative_accusative,True,object,telefonas,Aš matau,telefoną,telefono,acc,gen,Aš matau telefoną.,Aš matau telefono.,-28.9767,-32.3289,1,5, telefon, telefono,1.5625,1
+T14-04,T14,control_affirmative_accusative,True,object,kompiuteris,Aš matau,kompiuterį,kompiuterio,acc,gen,Aš matau kompiuterį.,Aš matau kompiuterio.,-28.0973,-32.1988,1,8,į,io,2.25,1
+T14-05,T14,control_affirmative_accusative,True,object,dviratis,Aš matau,dviratį,dviračio,acc,gen,Aš matau dviratį.,Aš matau dviračio.,-32.2211,-34.3296,1,6,irat,ira,-1.25,0
+T14-06,T14,control_affirmative_accusative,True,object,žemėlapis,Aš matau,žemėlapį,žemėlapio,acc,gen,Aš matau žemėlapį.,Aš matau žemėlapio.,-31.3701,-36.0835,1,9,į,io,3.125,1
+T14-07,T14,control_affirmative_accusative,True,object,sąsiuvinis,Aš matau,sąsiuvinį,sąsiuvinio,acc,gen,Aš matau sąsiuvinį.,Aš matau sąsiuvinio.,-39.1183,-42.5148,1,8,inį,inio,1.6875,1
+T14-08,T14,control_affirmative_accusative,True,object,pieštukas,Aš matau,pieštuką,pieštuko,acc,gen,Aš matau pieštuką.,Aš matau pieštuko.,-33.2317,-35.4442,1,7,uk,uko,2.75,1
+T14-09,T14,control_affirmative_accusative,True,object,lagaminas,Aš matau,lagaminą,lagamino,acc,gen,Aš matau lagaminą.,Aš matau lagamino.,-33.1484,-39.3676,1,6,amin,amino,5.4375,1
+T14-10,T14,control_affirmative_accusative,True,object,laikrodis,Aš matau,laikrodį,laikrodžio,acc,gen,Aš matau laikrodį.,Aš matau laikrodžio.,-31.6982,-35.5443,1,7,į,žio,1.5,1
+T15-01,T15,control_preposition_i_accusative,True,place,mokykla,Ėjau į,mokyklą,mokyklos,acc,gen,Ėjau į mokyklą.,Ėjau į mokyklos.,-27.0821,-34.1566,1,8,ą,os,2.5,1
+T15-02,T15,control_preposition_i_accusative,True,place,parduotuvė,Ėjau į,parduotuvę,parduotuvės,acc,gen,Ėjau į parduotuvę.,Ėjau į parduotuvės.,-27.4132,-31.2983,1,8,ę,ės,2.875,1
+T15-03,T15,control_preposition_i_accusative,True,place,upė,Ėjau į,upę,upės,acc,gen,Ėjau į upę.,Ėjau į upės.,-33.446,-36.9241,1,6,ę,ės,0.0,0
+T15-04,T15,control_preposition_i_accusative,True,place,tiltas,Ėjau į,tiltą,tilto,acc,gen,Ėjau į tiltą.,Ėjau į tilto.,-30.7818,-35.8456,1,5, tilt, til,2.8125,1
+T15-05,T15,control_preposition_i_accusative,True,place,namas,Ėjau į,namą,namo,acc,gen,Ėjau į namą.,Ėjau į namo.,-29.7373,-31.5231,1,6,ą,o,1.375,1
+T15-06,T15,control_preposition_i_accusative,True,place,parkas,Ėjau į,parką,parko,acc,gen,Ėjau į parką.,Ėjau į parko.,-28.436,-35.3642,1,6,ą,o,2.75,1
+T15-07,T15,control_preposition_i_accusative,True,place,stotis,Ėjau į,stotį,stoties,acc,gen,Ėjau į stotį.,Ėjau į stoties.,-30.6489,-36.9724,1,7,į,ies,2.875,1
+T15-08,T15,control_preposition_i_accusative,True,place,bažnyčia,Ėjau į,bažnyčią,bažnyčios,acc,gen,Ėjau į bažnyčią.,Ėjau į bažnyčios.,-28.7136,-35.9834,1,8,či,č,3.875,1
+T15-09,T15,control_preposition_i_accusative,True,place,ligoninė,Ėjau į,ligoninę,ligoninės,acc,gen,Ėjau į ligoninę.,Ėjau į ligoninės.,-28.8872,-31.9346,1,6,onin,on,1.25,1
+T15-10,T15,control_preposition_i_accusative,True,place,aikštė,Ėjau į,aikštę,aikštės,acc,gen,Ėjau į aikštę.,Ėjau į aikštės.,-29.79,-34.9553,1,7,ę,ės,3.25,1
+T16-01,T16,control_preposition_per_accusative,True,place,mokykla,Ėjau per,mokyklą,mokyklos,acc,gen,Ėjau per mokyklą.,Ėjau per mokyklos.,-32.6808,-37.4638,1,8,ą,os,1.125,1
+T16-02,T16,control_preposition_per_accusative,True,place,parduotuvė,Ėjau per,parduotuvę,parduotuvės,acc,gen,Ėjau per parduotuvę.,Ėjau per parduotuvės.,-32.2977,-35.7709,1,8,ę,ės,1.25,1
+T16-03,T16,control_preposition_per_accusative,True,place,upė,Ėjau per,upę,upės,acc,gen,Ėjau per upę.,Ėjau per upės.,-35.2129,-37.4418,1,6,ę,ės,-0.5,0
+T16-04,T16,control_preposition_per_accusative,True,place,tiltas,Ėjau per,tiltą,tilto,acc,gen,Ėjau per tiltą.,Ėjau per tilto.,-34.9482,-37.5301,1,5, tilt, til,2.25,1
+T16-05,T16,control_preposition_per_accusative,True,place,namas,Ėjau per,namą,namo,acc,gen,Ėjau per namą.,Ėjau per namo.,-33.9553,-36.4882,1,6,ą,o,1.0,1
+T16-06,T16,control_preposition_per_accusative,True,place,parkas,Ėjau per,parką,parko,acc,gen,Ėjau per parką.,Ėjau per parko.,-31.7622,-38.4312,1,6,ą,o,2.375,1
+T16-07,T16,control_preposition_per_accusative,True,place,stotis,Ėjau per,stotį,stoties,acc,gen,Ėjau per stotį.,Ėjau per stoties.,-35.1174,-40.267,1,7,į,ies,3.0,1
+T16-08,T16,control_preposition_per_accusative,True,place,bažnyčia,Ėjau per,bažnyčią,bažnyčios,acc,gen,Ėjau per bažnyčią.,Ėjau per bažnyčios.,-33.0409,-38.7862,1,8,či,č,1.875,1
+T16-09,T16,control_preposition_per_accusative,True,place,ligoninė,Ėjau per,ligoninę,ligoninės,acc,gen,Ėjau per ligoninę.,Ėjau per ligoninės.,-35.571,-37.6645,1,6,onin,on,-0.625,0
+T16-10,T16,control_preposition_per_accusative,True,place,aikštė,Ėjau per,aikštę,aikštės,acc,gen,Ėjau per aikštę.,Ėjau per aikštės.,-34.3759,-39.1732,1,7,ę,ės,2.625,1
