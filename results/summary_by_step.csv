@@ -1,0 +1,199 @@
+step,pairs,group,n,sentence_acc,first_diff_acc
+0,jak,ALL,301,0.694,0.684
+0,jak,3.1 Nominative case,28,0.393,0.429
+0,jak,3.2 Genitive case,26,0.808,0.769
+0,jak,3.3 Dative case,42,0.69,0.81
+0,jak,3.4 Accusative case,30,0.433,0.567
+0,jak,3.5 Instrumental case,65,0.692,0.677
+0,jak,3.6 Locative case,110,0.818,0.718
+0,templates,ALL,160,0.806,0.731
+0,templates,control_affirmative_accusative,20,0.95,0.9
+0,templates,control_preposition_i_accusative,10,1.0,1.0
+0,templates,control_preposition_per_accusative,10,1.0,0.8
+0,templates,negation_genitive,30,0.567,0.5
+0,templates,preposition_be_genitive,10,0.9,0.7
+0,templates,preposition_iki_genitive,10,1.0,0.9
+0,templates,preposition_prie_genitive,10,1.0,0.9
+0,templates,preposition_su_instrumental,10,1.0,0.9
+0,templates,verb_governs_dative,20,0.8,0.65
+0,templates,verb_governs_genitive,30,0.6,0.633
+154,jak,ALL,301,0.731,0.684
+154,jak,3.1 Nominative case,28,0.393,0.429
+154,jak,3.2 Genitive case,26,0.885,0.769
+154,jak,3.3 Dative case,42,0.81,0.881
+154,jak,3.4 Accusative case,30,0.4,0.5
+154,jak,3.5 Instrumental case,65,0.677,0.631
+154,jak,3.6 Locative case,110,0.873,0.736
+154,templates,ALL,160,0.931,0.819
+154,templates,control_affirmative_accusative,20,1.0,0.95
+154,templates,control_preposition_i_accusative,10,1.0,0.9
+154,templates,control_preposition_per_accusative,10,1.0,0.9
+154,templates,negation_genitive,30,0.867,0.8
+154,templates,preposition_be_genitive,10,1.0,0.8
+154,templates,preposition_iki_genitive,10,1.0,0.9
+154,templates,preposition_prie_genitive,10,1.0,0.9
+154,templates,preposition_su_instrumental,10,1.0,0.9
+154,templates,verb_governs_dative,20,0.9,0.8
+154,templates,verb_governs_genitive,30,0.833,0.633
+307,jak,ALL,301,0.738,0.708
+307,jak,3.1 Nominative case,28,0.429,0.464
+307,jak,3.2 Genitive case,26,0.846,0.769
+307,jak,3.3 Dative case,42,0.857,0.857
+307,jak,3.4 Accusative case,30,0.433,0.567
+307,jak,3.5 Instrumental case,65,0.692,0.662
+307,jak,3.6 Locative case,110,0.855,0.764
+307,templates,ALL,160,0.956,0.844
+307,templates,control_affirmative_accusative,20,1.0,1.0
+307,templates,control_preposition_i_accusative,10,1.0,0.9
+307,templates,control_preposition_per_accusative,10,1.0,0.8
+307,templates,negation_genitive,30,0.833,0.8
+307,templates,preposition_be_genitive,10,1.0,0.8
+307,templates,preposition_iki_genitive,10,1.0,0.9
+307,templates,preposition_prie_genitive,10,1.0,0.9
+307,templates,preposition_su_instrumental,10,1.0,0.9
+307,templates,verb_governs_dative,20,1.0,0.9
+307,templates,verb_governs_genitive,30,0.933,0.7
+460,jak,ALL,301,0.731,0.714
+460,jak,3.1 Nominative case,28,0.429,0.5
+460,jak,3.2 Genitive case,26,0.808,0.731
+460,jak,3.3 Dative case,42,0.786,0.857
+460,jak,3.4 Accusative case,30,0.533,0.6
+460,jak,3.5 Instrumental case,65,0.631,0.646
+460,jak,3.6 Locative case,110,0.882,0.782
+460,templates,ALL,160,0.963,0.85
+460,templates,control_affirmative_accusative,20,1.0,0.95
+460,templates,control_preposition_i_accusative,10,1.0,1.0
+460,templates,control_preposition_per_accusative,10,1.0,0.9
+460,templates,negation_genitive,30,0.833,0.8
+460,templates,preposition_be_genitive,10,1.0,0.8
+460,templates,preposition_iki_genitive,10,1.0,0.9
+460,templates,preposition_prie_genitive,10,1.0,0.9
+460,templates,preposition_su_instrumental,10,1.0,0.8
+460,templates,verb_governs_dative,20,1.0,0.9
+460,templates,verb_governs_genitive,30,0.967,0.733
+614,jak,ALL,301,0.777,0.721
+614,jak,3.1 Nominative case,28,0.5,0.5
+614,jak,3.2 Genitive case,26,0.808,0.731
+614,jak,3.3 Dative case,42,0.905,0.857
+614,jak,3.4 Accusative case,30,0.7,0.733
+614,jak,3.5 Instrumental case,65,0.662,0.631
+614,jak,3.6 Locative case,110,0.882,0.773
+614,templates,ALL,160,0.969,0.844
+614,templates,control_affirmative_accusative,20,1.0,0.95
+614,templates,control_preposition_i_accusative,10,1.0,0.9
+614,templates,control_preposition_per_accusative,10,1.0,1.0
+614,templates,negation_genitive,30,0.9,0.8
+614,templates,preposition_be_genitive,10,1.0,0.8
+614,templates,preposition_iki_genitive,10,1.0,0.9
+614,templates,preposition_prie_genitive,10,1.0,1.0
+614,templates,preposition_su_instrumental,10,1.0,0.8
+614,templates,verb_governs_dative,20,1.0,0.9
+614,templates,verb_governs_genitive,30,0.933,0.667
+768,jak,ALL,301,0.777,0.708
+768,jak,3.1 Nominative case,28,0.536,0.571
+768,jak,3.2 Genitive case,26,0.808,0.692
+768,jak,3.3 Dative case,42,0.905,0.857
+768,jak,3.4 Accusative case,30,0.733,0.7
+768,jak,3.5 Instrumental case,65,0.585,0.585
+768,jak,3.6 Locative case,110,0.909,0.764
+768,templates,ALL,160,0.969,0.863
+768,templates,control_affirmative_accusative,20,1.0,0.95
+768,templates,control_preposition_i_accusative,10,1.0,0.9
+768,templates,control_preposition_per_accusative,10,1.0,1.0
+768,templates,negation_genitive,30,0.9,0.8
+768,templates,preposition_be_genitive,10,1.0,0.8
+768,templates,preposition_iki_genitive,10,1.0,0.9
+768,templates,preposition_prie_genitive,10,1.0,1.0
+768,templates,preposition_su_instrumental,10,1.0,0.8
+768,templates,verb_governs_dative,20,1.0,0.95
+768,templates,verb_governs_genitive,30,0.933,0.733
+921,jak,ALL,301,0.794,0.704
+921,jak,3.1 Nominative case,28,0.464,0.5
+921,jak,3.2 Genitive case,26,0.808,0.692
+921,jak,3.3 Dative case,42,0.905,0.833
+921,jak,3.4 Accusative case,30,0.767,0.667
+921,jak,3.5 Instrumental case,65,0.708,0.662
+921,jak,3.6 Locative case,110,0.891,0.745
+921,templates,ALL,160,0.975,0.863
+921,templates,control_affirmative_accusative,20,1.0,0.95
+921,templates,control_preposition_i_accusative,10,1.0,1.0
+921,templates,control_preposition_per_accusative,10,1.0,1.0
+921,templates,negation_genitive,30,0.9,0.8
+921,templates,preposition_be_genitive,10,1.0,0.8
+921,templates,preposition_iki_genitive,10,1.0,0.9
+921,templates,preposition_prie_genitive,10,1.0,1.0
+921,templates,preposition_su_instrumental,10,1.0,0.8
+921,templates,verb_governs_dative,20,1.0,0.95
+921,templates,verb_governs_genitive,30,0.967,0.7
+1074,jak,ALL,301,0.814,0.731
+1074,jak,3.1 Nominative case,28,0.571,0.536
+1074,jak,3.2 Genitive case,26,0.808,0.731
+1074,jak,3.3 Dative case,42,0.905,0.833
+1074,jak,3.4 Accusative case,30,0.767,0.7
+1074,jak,3.5 Instrumental case,65,0.708,0.677
+1074,jak,3.6 Locative case,110,0.918,0.782
+1074,templates,ALL,160,1.0,0.875
+1074,templates,control_affirmative_accusative,20,1.0,0.95
+1074,templates,control_preposition_i_accusative,10,1.0,0.9
+1074,templates,control_preposition_per_accusative,10,1.0,1.0
+1074,templates,negation_genitive,30,1.0,0.8
+1074,templates,preposition_be_genitive,10,1.0,0.8
+1074,templates,preposition_iki_genitive,10,1.0,1.0
+1074,templates,preposition_prie_genitive,10,1.0,1.0
+1074,templates,preposition_su_instrumental,10,1.0,0.9
+1074,templates,verb_governs_dative,20,1.0,1.0
+1074,templates,verb_governs_genitive,30,1.0,0.7
+1228,jak,ALL,301,0.804,0.718
+1228,jak,3.1 Nominative case,28,0.536,0.5
+1228,jak,3.2 Genitive case,26,0.808,0.692
+1228,jak,3.3 Dative case,42,0.905,0.833
+1228,jak,3.4 Accusative case,30,0.8,0.767
+1228,jak,3.5 Instrumental case,65,0.692,0.646
+1228,jak,3.6 Locative case,110,0.9,0.764
+1228,templates,ALL,160,0.988,0.856
+1228,templates,control_affirmative_accusative,20,1.0,0.95
+1228,templates,control_preposition_i_accusative,10,1.0,0.9
+1228,templates,control_preposition_per_accusative,10,1.0,0.9
+1228,templates,negation_genitive,30,0.933,0.8
+1228,templates,preposition_be_genitive,10,1.0,0.8
+1228,templates,preposition_iki_genitive,10,1.0,1.0
+1228,templates,preposition_prie_genitive,10,1.0,1.0
+1228,templates,preposition_su_instrumental,10,1.0,0.8
+1228,templates,verb_governs_dative,20,1.0,0.95
+1228,templates,verb_governs_genitive,30,1.0,0.7
+1382,jak,ALL,301,0.801,0.714
+1382,jak,3.1 Nominative case,28,0.536,0.5
+1382,jak,3.2 Genitive case,26,0.808,0.692
+1382,jak,3.3 Dative case,42,0.905,0.833
+1382,jak,3.4 Accusative case,30,0.767,0.7
+1382,jak,3.5 Instrumental case,65,0.692,0.646
+1382,jak,3.6 Locative case,110,0.9,0.773
+1382,templates,ALL,160,0.988,0.85
+1382,templates,control_affirmative_accusative,20,1.0,0.95
+1382,templates,control_preposition_i_accusative,10,1.0,0.8
+1382,templates,control_preposition_per_accusative,10,1.0,0.9
+1382,templates,negation_genitive,30,0.933,0.8
+1382,templates,preposition_be_genitive,10,1.0,0.8
+1382,templates,preposition_iki_genitive,10,1.0,1.0
+1382,templates,preposition_prie_genitive,10,1.0,1.0
+1382,templates,preposition_su_instrumental,10,1.0,0.8
+1382,templates,verb_governs_dative,20,1.0,0.95
+1382,templates,verb_governs_genitive,30,1.0,0.7
+1535,jak,ALL,301,0.801,0.721
+1535,jak,3.1 Nominative case,28,0.536,0.5
+1535,jak,3.2 Genitive case,26,0.808,0.692
+1535,jak,3.3 Dative case,42,0.905,0.833
+1535,jak,3.4 Accusative case,30,0.733,0.733
+1535,jak,3.5 Instrumental case,65,0.692,0.646
+1535,jak,3.6 Locative case,110,0.909,0.782
+1535,templates,ALL,160,0.994,0.85
+1535,templates,control_affirmative_accusative,20,1.0,0.95
+1535,templates,control_preposition_i_accusative,10,1.0,0.8
+1535,templates,control_preposition_per_accusative,10,1.0,0.9
+1535,templates,negation_genitive,30,0.967,0.8
+1535,templates,preposition_be_genitive,10,1.0,0.8
+1535,templates,preposition_iki_genitive,10,1.0,1.0
+1535,templates,preposition_prie_genitive,10,1.0,1.0
+1535,templates,preposition_su_instrumental,10,1.0,0.8
+1535,templates,verb_governs_dative,20,1.0,0.95
+1535,templates,verb_governs_genitive,30,1.0,0.7

@@ -1,0 +1,59 @@
+{
+  "model": "snaps/snapshot-step001382",
+  "pairs": "lt_case_minimal_pairs.csv",
+  "n": 160,
+  "sentence_acc": 0.988,
+  "first_diff_acc": 0.85,
+  "by_group": {
+    "control_affirmative_accusative": {
+      "n": 20,
+      "sentence_acc": 1.0,
+      "first_diff_acc": 0.95
+    },
+    "control_preposition_i_accusative": {
+      "n": 10,
+      "sentence_acc": 1.0,
+      "first_diff_acc": 0.8
+    },
+    "control_preposition_per_accusative": {
+      "n": 10,
+      "sentence_acc": 1.0,
+      "first_diff_acc": 0.9
+    },
+    "negation_genitive": {
+      "n": 30,
+      "sentence_acc": 0.933,
+      "first_diff_acc": 0.8
+    },
+    "preposition_be_genitive": {
+      "n": 10,
+      "sentence_acc": 1.0,
+      "first_diff_acc": 0.8
+    },
+    "preposition_iki_genitive": {
+      "n": 10,
+      "sentence_acc": 1.0,
+      "first_diff_acc": 1.0
+    },
+    "preposition_prie_genitive": {
+      "n": 10,
+      "sentence_acc": 1.0,
+      "first_diff_acc": 1.0
+    },
+    "preposition_su_instrumental": {
+      "n": 10,
+      "sentence_acc": 1.0,
+      "first_diff_acc": 0.8
+    },
+    "verb_governs_dative": {
+      "n": 20,
+      "sentence_acc": 1.0,
+      "first_diff_acc": 0.95
+    },
+    "verb_governs_genitive": {
+      "n": 30,
+      "sentence_acc": 1.0,
+      "first_diff_acc": 0.7
+    }
+  }
+}

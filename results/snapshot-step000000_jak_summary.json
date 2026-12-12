@@ -1,0 +1,39 @@
+{
+  "model": "snaps/snapshot-step000000",
+  "pairs": "jak_pairs_annotated.csv",
+  "n": 301,
+  "sentence_acc": 0.694,
+  "first_diff_acc": 0.684,
+  "by_group": {
+    "3.1 Nominative case": {
+      "n": 28,
+      "sentence_acc": 0.393,
+      "first_diff_acc": 0.429
+    },
+    "3.2 Genitive case": {
+      "n": 26,
+      "sentence_acc": 0.808,
+      "first_diff_acc": 0.769
+    },
+    "3.3 Dative case": {
+      "n": 42,
+      "sentence_acc": 0.69,
+      "first_diff_acc": 0.81
+    },
+    "3.4 Accusative case": {
+      "n": 30,
+      "sentence_acc": 0.433,
+      "first_diff_acc": 0.567
+    },
+    "3.5 Instrumental case": {
+      "n": 65,
+      "sentence_acc": 0.692,
+      "first_diff_acc": 0.677
+    },
+    "3.6 Locative case": {
+      "n": 110,
+      "sentence_acc": 0.818,
+      "first_diff_acc": 0.718
+    }
+  }
+}
